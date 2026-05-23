@@ -1,0 +1,11 @@
+{
+  "name": "leeklopfers/site-gtag-manager",
+  "description": "Test tooling for the Site Gtag Manager plugin.",
+  "type": "project",
+  "require-dev": {
+    "phpunit/phpunit": "^11.5"
+  },
+  "scripts": {
+    "test": "phpunit"
+  }
+}
